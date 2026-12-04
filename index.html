@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+
+</head>
+<body>
+
+    <div class="sidebar">
+
+        <div class="addBooks">
+            
+            <p>Add Book</p>
+
+            <form>
+                
+                <label for="Name">Name:</label>
+                <input type="text" id="NewName">
+
+                <label for="author">Author:</label>
+                <input type="text" id="Author">
+
+                <label for="Pages">No. of Pages:</label>
+                <input type="number" id="Pages">
+
+                <div class="read-option">
+                    <label for="hasRead">Read:</label>
+                    <input type="checkbox" id="hasRead">
+                </div>
+                
+                <label for="image">image</label>
+                <input type="file" id="bookImage">
+
+                <button id="submit">Add</button>
+
+            </form>
+
+
+            
+        </div>
+
+    </div>
+
+    <div class="content">
+
+        <div class="heading">
+
+            Bookshelf
+
+        </div>
+        
+        <div class="display" id="grid">
+
+
+
+        </div>
+
+    </div>
+
+
+    
+</body>
+</html>
